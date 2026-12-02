@@ -1,0 +1,16 @@
+{
+  "sources": [
+    {
+      "file": "osm_local.xml",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-80.61,28.53,-80.55,28.59",
+      "sha256": "4b05c11c2f63e7fc8bd3a0dae4157476225237bb8327cf09addb77621c3f3ac0"
+    },
+    {
+      "file": "osm_city.xml",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-80.82,28.60,-80.80,28.62",
+      "sha256": "5a964d8c9b2faffc4c11dad321c660287be70b27e73352c935b726b921120eab"
+    }
+  ],
+  "credit": "\u00a9 OpenStreetMap contributors, ODbL; https://www.openstreetmap.org/copyright",
+  "scope": "Bounded local road/rail/coast extract and separate Titusville area; not exhaustive nearest-city search."
+}

@@ -1,0 +1,37 @@
+{
+  "01_data_collection_api.ipynb": {
+    "status": "PASS",
+    "seconds": 35.42193603515625,
+    "code_cells": 30
+  },
+  "02_web_scraping.ipynb": {
+    "status": "PASS",
+    "seconds": 5.557570695877075,
+    "code_cells": 16
+  },
+  "03_data_wrangling.ipynb": {
+    "status": "PASS",
+    "seconds": 1.5625784397125244,
+    "code_cells": 16
+  },
+  "04_eda_sql.ipynb": {
+    "status": "PASS",
+    "seconds": 5.653768539428711,
+    "code_cells": 21
+  },
+  "05_eda_visualization.ipynb": {
+    "status": "PASS",
+    "seconds": 10.978161811828613,
+    "code_cells": 16
+  },
+  "06_folium_analysis.ipynb": {
+    "status": "PASS",
+    "seconds": 3.2942779064178467,
+    "code_cells": 24
+  },
+  "07_machine_learning.ipynb": {
+    "status": "PASS",
+    "seconds": 148.48181128501892,
+    "code_cells": 34
+  }
+}

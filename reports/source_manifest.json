@@ -1,0 +1,99 @@
+[
+  {
+    "url": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/6bVXawUSEJdtD1EHI9TQTg/payloads.json",
+    "file": "payloads.json",
+    "bytes": 103640,
+    "sha256": "6a2d37265f612a8b025f5e96b80d9c5e304e4a2b4110ee9adf9d75b6bb023f09",
+    "status": "OK"
+  },
+  {
+    "url": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBM-DS0321EN-SkillsNetwork/datasets/API_call_spacex_api.json",
+    "file": "API_call_spacex_api.json",
+    "bytes": 269589,
+    "sha256": "a94498f2971099af19926d1b538e784803db3d88eeade9035639e088b0a8fe1e",
+    "status": "OK"
+  },
+  {
+    "url": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBM-DS0321EN-SkillsNetwork/datasets/dataset_part_1.csv",
+    "file": "dataset_part_1.csv",
+    "bytes": 11634,
+    "sha256": "606fecaf0209f41cc79aeb383b8519ba854bab8b198762952bf0c3c34e0c6c6f",
+    "status": "OK"
+  },
+  {
+    "url": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBM-DS0321EN-SkillsNetwork/datasets/dataset_part_2.csv",
+    "file": "dataset_part_2.csv",
+    "bytes": 12100,
+    "sha256": "176e74024eb330504fc392a2784dc0b25a605f5748d2f7df6d490f073c08edeb",
+    "status": "OK"
+  },
+  {
+    "url": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBM-DS0321EN-SkillsNetwork/datasets/dataset_part_3.csv",
+    "file": "dataset_part_3.csv",
+    "bytes": 31470,
+    "sha256": "cd88834e78fd23cca1500590092d91a9f29b5e5be1a9367f0c27ba48e2607f4c",
+    "status": "OK"
+  },
+  {
+    "url": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBM-DS0321EN-SkillsNetwork/datasets/spacex_launch_geo.csv",
+    "file": "spacex_launch_geo.csv",
+    "bytes": 7710,
+    "sha256": "7c901d477e8b7916d975bb5dced8f6e5ac0bd0121aa27f3796659a289eb7013a",
+    "status": "OK"
+  },
+  {
+    "url": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBM-DS0321EN-SkillsNetwork/labs/module_2/data/Spacex.csv",
+    "file": "Spacex.csv",
+    "bytes": 11928,
+    "sha256": "eab92c7d65e5c7e1eaf3177917283f8dc5ff5cafe5f286bac47e22c4024b997b",
+    "status": "OK"
+  },
+  {
+    "url": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBM-DS0321EN-SkillsNetwork/labs/module_3/spacex_launch_dash.csv",
+    "file": "spacex_launch_dash.csv",
+    "status": "ERROR",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBMDeveloperSkillsNetwork-DS0701EN-SkillsNetwork/api/dataset_part_2.csv",
+    "file": "dataset_part_2.csv",
+    "bytes": 12100,
+    "sha256": "176e74024eb330504fc392a2784dc0b25a605f5748d2f7df6d490f073c08edeb",
+    "status": "OK"
+  },
+  {
+    "url": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/VbmjUw14jGPt8E8_Hb6lQA/rockets.json",
+    "file": "rockets.json",
+    "bytes": 7325,
+    "sha256": "525df041c81acc1ecefa0fafbcc2aa402adf065d8617aeb3c74e0a86e0f4e2ed",
+    "status": "OK"
+  },
+  {
+    "url": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/XnXIdEANhnOV_Zs5xtbWgQ/launchpads.json",
+    "file": "launchpads.json",
+    "bytes": 599,
+    "sha256": "3575d5ede56aaef48cc00196aed002cbeb2ab48a4b8fe5bf356d7e2a0daee9f8",
+    "status": "OK"
+  },
+  {
+    "url": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/edwB5Rch3YxgP_Kcq3Fqog/cores.json",
+    "file": "cores.json",
+    "bytes": 7151,
+    "sha256": "fd28715d8ac429a15892dd8c0b6a32627efa5167f068fe8599181ae90199abf7",
+    "status": "OK"
+  },
+  {
+    "url": "https://en.wikipedia.org/w/index.php?title=List_of_Falcon_9_and_Falcon_Heavy_launches&oldid=1027686922",
+    "file": "wikipedia_1027686922.html",
+    "bytes": 3373013,
+    "sha256": "9a10155dde1997809ec25703e2687db1ca7e5f72e0b028efb9d183654ef54bde",
+    "status": "OK"
+  },
+  {
+    "url": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBM-DS0321EN-SkillsNetwork/datasets/spacex_launch_dash.csv",
+    "file": "spacex_launch_dash.csv",
+    "status": "OK",
+    "bytes": 2476,
+    "sha256": "e19fe7a7870631d66c9c08c57dea6306aa5d8f721bebe9edbaa3b4fc8419bfd2"
+  }
+]

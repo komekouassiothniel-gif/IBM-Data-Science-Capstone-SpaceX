@@ -1,0 +1,56 @@
+{
+  "checks": [
+    {
+      "site": "ALL",
+      "callback_ranges_tested": 3,
+      "status": "PASS"
+    },
+    {
+      "site": "CCAFS LC-40",
+      "callback_ranges_tested": 3,
+      "status": "PASS"
+    },
+    {
+      "site": "VAFB SLC-4E",
+      "callback_ranges_tested": 3,
+      "status": "PASS"
+    },
+    {
+      "site": "KSC LC-39A",
+      "callback_ranges_tested": 3,
+      "status": "PASS"
+    },
+    {
+      "site": "CCAFS SLC-40",
+      "callback_ranges_tested": 3,
+      "status": "PASS"
+    }
+  ],
+  "best_site": "KSC LC-39A",
+  "site_summary": [
+    {
+      "Launch Site": "CCAFS LC-40",
+      "count": 26,
+      "sum": 7,
+      "mean": 0.2692307692307692
+    },
+    {
+      "Launch Site": "CCAFS SLC-40",
+      "count": 7,
+      "sum": 3,
+      "mean": 0.42857142857142855
+    },
+    {
+      "Launch Site": "KSC LC-39A",
+      "count": 13,
+      "sum": 10,
+      "mean": 0.7692307692307693
+    },
+    {
+      "Launch Site": "VAFB SLC-4E",
+      "count": 10,
+      "sum": 4,
+      "mean": 0.4
+    }
+  ]
+}

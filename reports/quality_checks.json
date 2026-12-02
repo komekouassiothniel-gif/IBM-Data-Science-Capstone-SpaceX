@@ -1,0 +1,54 @@
+{
+  "notebooks": [
+    {
+      "notebook": "01_data_collection_api.ipynb",
+      "executed_cells": 29,
+      "errors": 0,
+      "status": "PASS"
+    },
+    {
+      "notebook": "02_web_scraping.ipynb",
+      "executed_cells": 15,
+      "errors": 0,
+      "status": "PASS"
+    },
+    {
+      "notebook": "03_data_wrangling.ipynb",
+      "executed_cells": 15,
+      "errors": 0,
+      "status": "PASS"
+    },
+    {
+      "notebook": "04_eda_sql.ipynb",
+      "executed_cells": 16,
+      "errors": 0,
+      "status": "PASS"
+    },
+    {
+      "notebook": "05_eda_visualization.ipynb",
+      "executed_cells": 15,
+      "errors": 0,
+      "status": "PASS"
+    },
+    {
+      "notebook": "06_folium_analysis.ipynb",
+      "executed_cells": 21,
+      "errors": 0,
+      "status": "PASS"
+    },
+    {
+      "notebook": "07_machine_learning.ipynb",
+      "executed_cells": 33,
+      "errors": 0,
+      "status": "PASS"
+    }
+  ],
+  "charts": 12,
+  "maps": 5,
+  "dashboard_screenshots": 4,
+  "map_screenshots": 5,
+  "sql_queries": 10,
+  "secret_pattern_scan": "PASS",
+  "scanned_files": 34,
+  "note": "Pattern scan is not a formal guarantee. Publication excludes raw/processed datasets, virtualenv, caches and unrelated files."
+}

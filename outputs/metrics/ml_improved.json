@@ -1,0 +1,97 @@
+[
+  {
+    "model": "Logistic Regression",
+    "best_parameters": {
+      "model__C": 0.01,
+      "model__penalty": "l2",
+      "model__solver": "lbfgs"
+    },
+    "cv_accuracy": 0.8464285714285713,
+    "test_accuracy": 0.8333333333333334,
+    "precision": 0.8,
+    "recall": 1.0,
+    "f1": 0.8888888888888888,
+    "confusion_matrix": [
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        12
+      ]
+    ]
+  },
+  {
+    "model": "SVM",
+    "best_parameters": {
+      "model__C": 31.622776601683793,
+      "model__gamma": 0.001,
+      "model__kernel": "rbf"
+    },
+    "cv_accuracy": 0.8607142857142855,
+    "test_accuracy": 0.8333333333333334,
+    "precision": 0.8,
+    "recall": 1.0,
+    "f1": 0.8888888888888888,
+    "confusion_matrix": [
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        12
+      ]
+    ]
+  },
+  {
+    "model": "Decision Tree",
+    "best_parameters": {
+      "model__criterion": "gini",
+      "model__max_depth": 4,
+      "model__max_features": "sqrt",
+      "model__min_samples_leaf": 2,
+      "model__min_samples_split": 10,
+      "model__splitter": "random"
+    },
+    "cv_accuracy": 0.875,
+    "test_accuracy": 0.8333333333333334,
+    "precision": 0.8,
+    "recall": 1.0,
+    "f1": 0.8888888888888888,
+    "confusion_matrix": [
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        12
+      ]
+    ]
+  },
+  {
+    "model": "KNN",
+    "best_parameters": {
+      "model__algorithm": "auto",
+      "model__n_neighbors": 7,
+      "model__p": 2
+    },
+    "cv_accuracy": 0.8625,
+    "test_accuracy": 0.8333333333333334,
+    "precision": 0.8,
+    "recall": 1.0,
+    "f1": 0.8888888888888888,
+    "confusion_matrix": [
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        12
+      ]
+    ]
+  }
+]

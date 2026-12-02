@@ -1,0 +1,30 @@
+[
+  {
+    "name": "jupyter-labs-spacex-data-collection-api-v2.ipynb",
+    "sha256": "00ec0f093cab5a3bcdef2f3ce2352fa8b04fcdb6cf7a36479c8e80f727e90125"
+  },
+  {
+    "name": "jupyter-labs-webscraping.ipynb",
+    "sha256": "bc99cba3c6b5dc411554292e598aaf933179926423d7fc9aa9c8bc2426c8320c"
+  },
+  {
+    "name": "labs-jupyter-spacex-Data wrangling-v2.ipynb",
+    "sha256": "ef37cfca2f8ac15a4253221ed71012338979dc27a0c88b66d77110b2381c5da8"
+  },
+  {
+    "name": "jupyter-labs-eda-sql-coursera_sqllite.ipynb",
+    "sha256": "a3e535b045f13f8201382d49148be8d79ffda27df519dc0774cbabe87a763189"
+  },
+  {
+    "name": "jupyter-labs-eda-dataviz-v2.ipynb",
+    "sha256": "d6df9c2c6b4ccbbfe60a6ad8540a0f153db18c344711496acd36dfeebc3315aa"
+  },
+  {
+    "name": "lab-jupyter-launch-site-location-v2.ipynb",
+    "sha256": "d0a8227043ce7fc9bd40016329c135727cb3e9c9f503e94ea3e737966ee72f6b"
+  },
+  {
+    "name": "SpaceX-Machine-Learning-Prediction-Part-5-v1.ipynb",
+    "sha256": "ddbbd38eb1e813499417eb2d4a4a8cac489a54276a1c1a1aab5d8345d8811bc6"
+  }
+]
