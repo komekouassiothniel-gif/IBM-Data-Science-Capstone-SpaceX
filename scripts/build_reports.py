@@ -118,7 +118,7 @@ criteria=['GitHub project URL','Complete PDF presentation','Executive Summary','
 proof=['README.md; remote verification pending','Not created: separate presentation step','reports/results_summary.md','reports/results_summary.md','notebooks/01_data_collection_api.ipynb','notebooks/02_web_scraping.ipynb','notebooks/03_data_wrangling.ipynb','notebooks/05_eda_visualization.ipynb','notebooks/04_eda_sql.ipynb','notebooks/06_folium_analysis.ipynb; dashboard/spacex_dash_app.py','outputs/charts/','outputs/sql/sql_results.md','outputs/maps/; outputs/screenshots/map_*.png','outputs/screenshots/dashboard_*.png; outputs/metrics/browser_tests.json','notebooks/07_machine_learning.ipynb; outputs/metrics/; reports/results_summary.md']
 rows=[]
 for i,(c,e) in enumerate(zip(criteria,proof),1):
- status='FAIL' if i==2 else 'PARTIAL' if i==1 or (i==13 and not (O/'metrics/osm_distances.csv').exists()) else 'PASS'
+ status='FAIL' if i==2 else 'PARTIAL' if (i==1 and not (P/'github_verification.json').exists()) or (i==13 and not (O/'metrics/osm_distances.csv').exists()) else 'PASS'
  rows.append({'Criterion':i,'Description':c,'Status':status,'Evidence':e,'Missing':'Final PDF presentation' if i==2 else 'Remote verification' if i==1 else 'Road/rail/city distances' if status=='PARTIAL' else 'No missing project evidence; slides still to be assembled'})
 (P/'grading_checklist.md').write_text('# Grading evidence checklist\n\nPASS means source evidence exists, not that the final presentation has been delivered or the grader will award a point.\n\n'+pd.DataFrame(rows).to_markdown(index=False))
 print('Reports generated')

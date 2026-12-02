@@ -1,0 +1,43 @@
+{
+  "commit": "54ccc0eda79c3d23f56353ff41674cc64a9a61ef",
+  "remote_head": "54ccc0eda79c3d23f56353ff41674cc64a9a61ef",
+  "branch": "main",
+  "notebook_links": [
+    {
+      "notebook": "01_data_collection_api.ipynb",
+      "url": "https://github.com/komekouassiothniel-gif/IBM-Data-Science-Capstone-SpaceX/blob/main/notebooks/01_data_collection_api.ipynb",
+      "status": 200
+    },
+    {
+      "notebook": "02_web_scraping.ipynb",
+      "url": "https://github.com/komekouassiothniel-gif/IBM-Data-Science-Capstone-SpaceX/blob/main/notebooks/02_web_scraping.ipynb",
+      "status": 200
+    },
+    {
+      "notebook": "03_data_wrangling.ipynb",
+      "url": "https://github.com/komekouassiothniel-gif/IBM-Data-Science-Capstone-SpaceX/blob/main/notebooks/03_data_wrangling.ipynb",
+      "status": 200
+    },
+    {
+      "notebook": "04_eda_sql.ipynb",
+      "url": "https://github.com/komekouassiothniel-gif/IBM-Data-Science-Capstone-SpaceX/blob/main/notebooks/04_eda_sql.ipynb",
+      "status": 200
+    },
+    {
+      "notebook": "05_eda_visualization.ipynb",
+      "url": "https://github.com/komekouassiothniel-gif/IBM-Data-Science-Capstone-SpaceX/blob/main/notebooks/05_eda_visualization.ipynb",
+      "status": 200
+    },
+    {
+      "notebook": "06_folium_analysis.ipynb",
+      "url": "https://github.com/komekouassiothniel-gif/IBM-Data-Science-Capstone-SpaceX/blob/main/notebooks/06_folium_analysis.ipynb",
+      "status": 200
+    },
+    {
+      "notebook": "07_machine_learning.ipynb",
+      "url": "https://github.com/komekouassiothniel-gif/IBM-Data-Science-Capstone-SpaceX/blob/main/notebooks/07_machine_learning.ipynb",
+      "status": 200
+    }
+  ],
+  "status": "PASS"
+}

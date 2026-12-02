@@ -24,3 +24,5 @@
 - Final schema validation repaired legacy markdown-only outputs fields and upgraded notebooks to nbformat 4.5 without changing code outputs.
 - Final quality checks: seven notebooks validated, zero stored error outputs; 12 chart PNGs, five map HTMLs, four dashboard screenshots, five map screenshots, ten SQL queries. See quality_checks.json.
 - OSM API bounded extracts completed road, rail, coast and Titusville distances after Overpass failures.
+
+- GitHub publication succeeded on main without force; remote SHA and seven notebook URLs verified (reports/github_verification.json).
